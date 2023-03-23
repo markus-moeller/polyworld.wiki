@@ -62,6 +62,8 @@ Before we kann start the installation process, we have to change the Makefiles
 
     fart -c -i -r Makefile* $(INSTALL_ROOT)\Qt4\qt-src-4.8.7 $(INSTALL_ROOT)\Qt\4.8.7  
 
+**Please note that after  _INSTALL_ROOT=_  must not be any character, not even a blank.**  
+
 Start the installation:  mingw32-make install  
 
 After it has finished, you should find the folder C:\Qt\4.8.7
