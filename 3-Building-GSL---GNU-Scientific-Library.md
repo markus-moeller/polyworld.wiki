@@ -10,10 +10,15 @@ Otherwise install MSYS2 without any compiler.
 
 Open the bash shell  
 
-Change into the GSL source folder  
+Change into the GSL source folder (here it is /D/Download/Source/gsl-2.7.1)
 
     export PATH=/C/Qt/Tools/mingw810_64/bin:/usr/local/bin:/usr/bin:/bin:/c/Windows/System32:/c/Windows:/c/Windows/System32/Wbem:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl  
 
     mkdir installdir  
 
     ./configure --prefix=/D/Download/Source/gsl-2.7.1/installdir MAKE="mingw32-make"  
+
+    mingw32-make  
+
+    mingw32-make install  
+ 
