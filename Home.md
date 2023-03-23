@@ -13,7 +13,7 @@ This document assumes the following directory structure. The descriptions refer 
 
 Build steps
 
-Installing QT Creator  
+[[Installing QT Creator|die-reference]]  
 Building Qt 4.8.7  
 Building GSL - GNU Scientific Library  
 Configure Qt Kit for 4.8.7  
