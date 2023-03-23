@@ -23,5 +23,5 @@ Copy and unzip file to C:\Qt4\tools
 
 Open a console window an change to folder C:\Qt4
 
-Change the PATH variable for the building process
+Change the PATH variable for the building process  
     set PATH=C:\Qt\Qt4\tools\mingw810_64\bin;C:\Qt\Qt4\tools;C:\Windows\System32;C:\Windows\System32\Wbem    
