@@ -24,4 +24,32 @@ Copy and unzip file to C:\Qt4\tools
 Open a console window an change to folder C:\Qt4
 
 Change the PATH variable for the building process  
+
     set PATH=C:\Qt\Qt4\tools\mingw810_64\bin;C:\Qt\Qt4\tools;C:\Windows\System32;C:\Windows\System32\Wbem    
+
+Enter the folder C:\Qt4\qt-src-4.8.7  
+
+Start configure  
+
+    .\configure.exe -platform win32-g++ -opensource -debug-and-release -opengl desktop -no-native-gestures -no-phonon -nomake examples -nomake demos -no-dsp -no-vcproj -no-cetest -no-s60 -no-qt3support -no-openvg -no-webkit  
+
+The build will be configured and qmake.exe is build  
+
+**After configure has been finished, we need to make changes to some Makefiles**  
+
+Changes to make  
+
+    in files
+    .\src\xmlpatterns\Makefile.Release  
+    .\src\xmlpatterns\Makefile.Debug  
+
+    add -fpermissive zu CLAGS and CXXFLAGS  
+
+    in files
+    .\src\script\Makefile.Release  
+    .\src\script\Makefile.Debug  
+    .\src\plugins\accessible\widgets\Makefile.Release  
+    .\src\plugins\accessible\widgets\Makefile.Debug  
+
+     hinzufügen -std=gnu90 -fpermissive zu CFLAGS
+ hinzufügen -std=gnu++98 -fpermissive zu CXXFLAGS
