@@ -73,6 +73,7 @@ After it has finished, you should find the folder C:\Qt\4.8.7
 Create the file **qt.conf** in C:\Qt\4.8.7\bin  
 
 Add the following content  
+
     [Paths]
     Prefix=..
     Translations = translations  
