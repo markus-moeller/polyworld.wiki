@@ -11,7 +11,7 @@ This document assumes the following directory structure. The descriptions refer 
     C:\Qt\6.x.y - The folder for Qt 6.x.y  
     C:\Qt\Tools - The folder contains e.g. the compiler
 
-    C:\Qt4      - Our Qt 4.8.7 build folder
+    C:\Qt4      - Our Qt 4.8.7 build folder containing the source code and tools
 
 Build steps
 
