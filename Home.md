@@ -1,8 +1,20 @@
-Welcome to the polyworld for Windows wiki!
+Welcome to the Polyworld for Windows wiki!
+
+Prerequisite
+
+This document assumes the following directory structure. The descriptions refer exclusively to this structure.    
+
+    C:\Qt       - The target folder for the official Qt installation
+    C:\Qt\5.x.y - The folder for Qt 5.x.y (optional)
+    C:\Qt\6.x.y - The folder for Qt 6.x.y  
+    C:\Qt\Tools - The folder contains e.g. the compiler
+
+    C:\Qt4      - Our Qt 4.8.7 build folder
 
 Build steps
 
+Installing QT Creator
 Building Qt 4.8.7  
 Building GSL - GNU Scientific Library  
-Installing QT Creator and configure Qt Kit for 4.8.7  
+Configure Qt Kit for 4.8.7  
 Installing GNU Core Utilities  
