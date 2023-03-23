@@ -37,8 +37,6 @@ The build will be configured and qmake.exe is build
 
 **After configure has been finished, we need to make changes to some Makefiles**  
 
-Changes to make  
-
     in files
     .\src\xmlpatterns\Makefile.Release  
     .\src\xmlpatterns\Makefile.Debug  
@@ -52,5 +50,5 @@ Changes to make
     .\src\plugins\accessible\widgets\Makefile.Debug  
 
     add -std=gnu90 -fpermissive to CFLAGS  
-    add -std=gnu++98 -fpermissive zu CXXFLAGS  
+    add -std=gnu++98 -fpermissive to CXXFLAGS  
 
