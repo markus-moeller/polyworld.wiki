@@ -10,3 +10,4 @@ to
 
     if header == "exit()\n":  
 
+The variable PATH must contain the path to the Python installation folder (e.g. C:\Python27)
