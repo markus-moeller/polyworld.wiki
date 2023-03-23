@@ -52,3 +52,4 @@ The build will be configured and qmake.exe is build
     add -std=gnu90 -fpermissive to CFLAGS  
     add -std=gnu++98 -fpermissive to CXXFLAGS  
 
+Start the build:  mingw32-make
