@@ -51,5 +51,6 @@ Changes to make
     .\src\plugins\accessible\widgets\Makefile.Release  
     .\src\plugins\accessible\widgets\Makefile.Debug  
 
-     hinzufügen -std=gnu90 -fpermissive zu CFLAGS
- hinzufügen -std=gnu++98 -fpermissive zu CXXFLAGS
+    add -std=gnu90 -fpermissive to CFLAGS  
+    add -std=gnu++98 -fpermissive zu CXXFLAGS  
+
