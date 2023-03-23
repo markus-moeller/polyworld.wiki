@@ -66,4 +66,15 @@ Before we kann start the installation process, we have to change the Makefiles
 
 Start the installation:  mingw32-make install  
 
-After it has finished, you should find the folder C:\Qt\4.8.7
+After it has finished, you should find the folder C:\Qt\4.8.7  
+
+**Copy the compiler folder from C:\Qt4\tools\mingw810_64  to  C:\Qt\Tools**  
+
+Create the file **qt.conf** in C:\Qt\4.8.7\bin  
+
+Add the following content  
+    [Paths]
+    Prefix=..
+    Translations = translations  
+
+
