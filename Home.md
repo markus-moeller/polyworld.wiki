@@ -1,5 +1,7 @@
 Welcome to the Polyworld for Windows wiki!
 
+![Polyworld on Windows](https://user-images.githubusercontent.com/2202235/227277840-e3316725-41dc-4a3e-b8db-4b21e6f88afe.png)
+
 **At the moment I am still working on the description. Without the prerequisites described here, building Polyworld is not possible.** 
 
 This document assumes the following directory structure. The descriptions refer exclusively to this structure.    
@@ -18,5 +20,3 @@ This document assumes the following directory structure. The descriptions refer 
 [[3 Building GNU Scientific Library|3-Building-GNU-Scientific-Library]]  
 [[4 Configure Qt Kit for 4.8.7|4-Configure-Qt-Kit-for-4.8.7]]  
 [[5 Installing GNU Core Utilities|5-Installing-GNU-Core-Utilities]]  
-
-![PolyworldWindows](https://user-images.githubusercontent.com/2202235/227277840-e3316725-41dc-4a3e-b8db-4b21e6f88afe.png)
