@@ -17,4 +17,4 @@ Build steps
 [[Building Qt 4.8.7|2-Building-Qt-4.8.7]]  
 [[Building GNU Scientific Library|3-Building-GNU-Scientific-Library]]  
 [[Configure Qt Kit for 4.8.7|4-Configure-Qt-Kit-for-4.8.7]]  
-Installing GNU Core Utilities  
+[[Installing GNU Core Utilities|5-Installing-GNU-Core-Utilities]]
