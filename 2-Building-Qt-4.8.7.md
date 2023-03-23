@@ -17,4 +17,6 @@ Rename the folder mingw64  to  mingw810_64
 
 To change the Makefiles for the installation, we need the tool  **fart**
 
-Download it here: https://sourceforge.net/projects/fart-it/files/fart-it/1.99b/fart199b_win64.zip/download
+Download it here: https://sourceforge.net/projects/fart-it/files/fart-it/1.99b/fart199b_win64.zip/download  
+
+Copy and unzip file to C:\Qt4\tools  
