@@ -58,6 +58,8 @@ Depending on the performance of the computer, building can take approx. 60 - 90 
 
 Before we kann start the installation process, we have to change the Makefiles  
 
+    set INSTALL_ROOT=  
+
     fart -c -i -r Makefile* $(INSTALL_ROOT)\Qt4\qt-src-4.8.7 $(INSTALL_ROOT)\Qt\4.8.7  
 
 Start the installation:  mingw32-make install  
