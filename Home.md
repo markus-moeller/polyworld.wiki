@@ -15,6 +15,6 @@ Build steps
 
 [[Installing QT Creator|1-Installing-Qt-Creator-and-Packages]]  
 [[Building Qt 4.8.7|2-Building-Qt-4.8.7]]  
-Building GSL - GNU Scientific Library  
+[[Building GNU Scientific Library|3-Building-GNU-Scientific-Library]]  
 Configure Qt Kit for 4.8.7  
 Installing GNU Core Utilities  
