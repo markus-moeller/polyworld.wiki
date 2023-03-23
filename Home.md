@@ -2,8 +2,6 @@ Welcome to the Polyworld for Windows wiki!
 
 **At the moment I am still working on the description. Without the prerequisites described here, building Polyworld is not possible.** 
 
-Prerequisite
-
 This document assumes the following directory structure. The descriptions refer exclusively to this structure.    
 
     C:\Qt       - The target folder for the official Qt installation
