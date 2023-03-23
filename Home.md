@@ -11,7 +11,7 @@ This document assumes the following directory structure. The descriptions refer 
 
     C:\Qt4      - Our Qt 4.8.7 build folder containing the source code and tools
 
-Build steps
+## Build steps
 
 [[Installing QT Creator|1-Installing-Qt-Creator-and-Packages]]  
 [[Building Qt 4.8.7|2-Building-Qt-4.8.7]]  
