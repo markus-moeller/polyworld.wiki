@@ -20,3 +20,8 @@ To change the Makefiles for the installation, we need the tool  **fart**
 Download it here: https://sourceforge.net/projects/fart-it/files/fart-it/1.99b/fart199b_win64.zip/download  
 
 Copy and unzip file to C:\Qt4\tools  
+
+Open a console window an change to folder C:\Qt4
+
+Change the PATH variable for the building process
+    set PATH=C:\Qt\Qt4\tools\mingw810_64\bin;C:\Qt\Qt4\tools;C:\Windows\System32;C:\Windows\System32\Wbem    
