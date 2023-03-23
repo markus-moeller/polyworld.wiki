@@ -4,4 +4,4 @@ Get the installer from <https://www.qt.io/download-qt-installer>
 
 Install at least the Qt Creator and maybe the latest framework version (6.4.3)  
 
-The installation folder must be C:\Qt !
+**The installation folder must be C:\Qt !**
