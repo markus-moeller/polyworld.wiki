@@ -12,7 +12,7 @@ Open the bash shell
 
 Change into the GSL source folder (here it is /D/Download/Source/gsl-2.7.1)
 
-    export PATH=/C/Qt/Tools/mingw810_64/bin:/usr/local/bin:/usr/bin:/bin:/c/Windows/System32:/c/Windows:/c/Windows/System32/Wbem:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl  
+    export PATH=/C/Qt4/tools/mingw810_64/bin:/usr/local/bin:/usr/bin:/bin:/c/Windows/System32:/c/Windows:/c/Windows/System32/Wbem:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl  
 
     mkdir installdir  
 
@@ -22,3 +22,9 @@ Change into the GSL source folder (here it is /D/Download/Source/gsl-2.7.1)
 
     mingw32-make install  
  
+Copy the needed files to the compiler folder  
+
+    cp installdir/bin/*.exe installdir/bin/*.dll /c/Qt4/tools/mingw810_64/bin  
+    cp -r installdir/include/gsl /c/Qt4/tools/mingw810_64/x86_64-w64-mingw32/include  
+    cp installdir/lib/libgsl* /c/Qt4/tools/mingw810_64/x86_64-w64-mingw32/lib  
+    cp installdir/bin/*.dll /c/Qt4/tools/mingw810_64/x86_64-w64-mingw32/lib  
