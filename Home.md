@@ -13,8 +13,8 @@ This document assumes the following directory structure. The descriptions refer 
 
 ## Build steps
 
-[[Installing QT Creator|1-Installing-Qt-Creator-and-Packages]]  
-[[Building Qt 4.8.7|2-Building-Qt-4.8.7]]  
-[[Building GNU Scientific Library|3-Building-GNU-Scientific-Library]]  
-[[Configure Qt Kit for 4.8.7|4-Configure-Qt-Kit-for-4.8.7]]  
-[[Installing GNU Core Utilities|5-Installing-GNU-Core-Utilities]]
+[[1 Installing QT Creator|1-Installing-Qt-Creator-and-Packages]]  
+[[2 Building Qt 4.8.7|2-Building-Qt-4.8.7]]  
+[[3 Building GNU Scientific Library|3-Building-GNU-Scientific-Library]]  
+[[4 Configure Qt Kit for 4.8.7|4-Configure-Qt-Kit-for-4.8.7]]  
+[[5 Installing GNU Core Utilities|5-Installing-GNU-Core-Utilities]]
