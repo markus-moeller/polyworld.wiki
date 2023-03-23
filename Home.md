@@ -20,4 +20,5 @@ This document assumes the following directory structure. The descriptions refer 
 [[3 Building GNU Scientific Library|3-Building-GNU-Scientific-Library]]  
 [[4 Configure Qt Kit for 4.8.7|4-Configure-Qt-Kit-for-4.8.7]]  
 [[5 Installing GNU Core Utilities|5-Installing-GNU-Core-Utilities]]  
+[[6 Install Python|ref]]
 Building Polyworld with the Qt Creator
