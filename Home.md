@@ -1,6 +1,7 @@
 Welcome to the Polyworld for Windows wiki!
 
-![Polyworld on Windows](https://user-images.githubusercontent.com/2202235/227277840-e3316725-41dc-4a3e-b8db-4b21e6f88afe.png)
+![PolyworldWindows](https://user-images.githubusercontent.com/2202235/228910775-0ce16434-eb05-4e49-af24-7656a7d91e04.png)
+
 
 **At the moment I am still working on the description. Without the prerequisites described here, building Polyworld is not possible.** 
 
