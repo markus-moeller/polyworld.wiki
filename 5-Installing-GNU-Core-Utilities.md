@@ -18,4 +18,4 @@ Copy the DLL files to the bin folder of your core utilities installation
 
 **Copy** the tool **mingw32-make.exe** from the compiler C:\Qt\Tools\mingw810_64\bin **to the core utilities folder** (e.g. C:\mingw\coreutils-5.3.0\bin) and **rename mingw32-make.exe to make.exe**
 
-
+**In the Release section you can download a fully prepared package.**
