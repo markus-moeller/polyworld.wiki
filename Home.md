@@ -3,8 +3,6 @@ Welcome to the Polyworld for Windows wiki!
 ![PolyworldWindows](https://user-images.githubusercontent.com/2202235/228910775-0ce16434-eb05-4e49-af24-7656a7d91e04.png)
 
 
-**At the moment I am still working on the description. Without the prerequisites described here, building Polyworld is not possible.** 
-
 This document assumes the following directory structure. The descriptions refer exclusively to this structure.    
 
     C:\Qt       - The target folder for the official Qt installation
