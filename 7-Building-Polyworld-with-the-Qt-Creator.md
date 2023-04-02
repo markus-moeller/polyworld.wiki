@@ -34,4 +34,8 @@ Open both project files (app.pro and library.pro) and change the path. Note the 
 
 The project files also contain an include path to the header files for OpenGL.
 
-    INCLUDEPATH += C:/Qt/Tools/mingw810_64/x86_64-w64-mingw32/include/GL
+    INCLUDEPATH += C:/Qt/Tools/mingw810_64/x86_64-w64-mingw32/include/GL  
+
+Right click on Polyworld -> Build  
+
+If the build is successful, copy the liblibrary.a from ./build/src/library/debug to ./lib
