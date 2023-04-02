@@ -79,3 +79,4 @@ Add the following content
     Translations = translations  
 
 
+**In the Release section you can download a fully prepared package.**
