@@ -38,4 +38,6 @@ The project files also contain an include path to the header files for OpenGL.
 
 Right click on Polyworld -> Build  
 
-If the build is successful, copy the liblibrary.a from ./build/src/library/debug to ./lib
+Create the folder .\lib
+
+**If the build is successful, copy the liblibrary.a from _./build/src/library/debug_  or _./build/src/library/release_ to _./lib_**
