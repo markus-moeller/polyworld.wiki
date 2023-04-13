@@ -6,8 +6,9 @@ Welcome to the Polyworld for Windows wiki!
 This document assumes the following directory structure. The descriptions refer exclusively to this structure.    
 
     C:\Qt       - The target folder for the official Qt installation
+    C:\Qt\4.8.7 - The folder for Qt 4.8.7 (for the Windows build)
     C:\Qt\5.x.y - The folder for Qt 5.x.y (optional)
-    C:\Qt\6.x.y - The folder for Qt 6.x.y  
+    C:\Qt\6.x.y - The folder for Qt 6.x.y (optional)
     C:\Qt\Tools - The folder contains e.g. the compiler
 
     C:\Qt4      - Our Qt 4.8.7 build folder containing the source code and tools
