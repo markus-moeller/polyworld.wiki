@@ -13,6 +13,8 @@ This document assumes the following directory structure. The descriptions refer 
 
     C:\Qt4      - Our Qt 4.8.7 build folder containing the source code and tools
 
+Polyworld for Windows uses dlfcn-win32 by Ramiro Polla
+
 ## Build steps
 
 [[1 Installing QT Creator|1-Installing-Qt-Creator-and-Packages]]  
